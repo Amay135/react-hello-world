@@ -1,4 +1,4 @@
-# React Hello World 👋
+# React Hello World
 
 Aplikasi React sederhana ini adalah titik awal (boilerplate) yang dibuat menggunakan [Create React App](https://github.com/facebook/create-react-app). Saat ini, aplikasi telah dimodifikasi untuk menampilkan teks "Hello world!".
 
@@ -21,7 +21,7 @@ npm start
 ```
 Aplikasi akan otomatis terbuka di *browser* pada alamat [http://localhost:3000](http://localhost:3000). Halaman akan otomatis *reload* jika kamu melakukan perubahan pada kode.
 
-## 🛠️ Struktur File Utama
+## Struktur File Utama
 * `src/App.js`: Komponen utama tempat teks "Hello world!" di-render.
 * `src/index.js`: Titik masuk (entry point) dari aplikasi React.
 * `src/App.css`: File untuk *styling* komponen App.
