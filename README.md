@@ -1,70 +1,43 @@
-# Getting Started with Create React App
+# React Hello World 👋
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Aplikasi React sederhana ini adalah titik awal (boilerplate) yang dibuat menggunakan [Create React App](https://github.com/facebook/create-react-app). Saat ini, aplikasi telah dimodifikasi untuk menampilkan teks "Hello world!".
 
-## Available Scripts
+## Cara Menjalankan Proyek
 
-In the project directory, you can run:
+Pastikan kamu sudah menginstal [Node.js](https://nodejs.org/) di komputermu. Setelah repositori ini di-clone, ikuti langkah-langkah berikut:
 
-### `npm start`
+### 1. Instalasi Dependensi
+Buka terminal di direktori proyek ini dan jalankan perintah berikut untuk menginstal semua *library* yang dibutuhkan:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```bash
+npm install
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 2. Menjalankan Aplikasi
+Setelah instalasi selesai, jalankan aplikasi di mode *development*:
 
-### `npm test`
+```bash
+npm start
+```
+Aplikasi akan otomatis terbuka di *browser* pada alamat [http://localhost:3000](http://localhost:3000). Halaman akan otomatis *reload* jika kamu melakukan perubahan pada kode.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🛠️ Struktur File Utama
+* `src/App.js`: Komponen utama tempat teks "Hello world!" di-render.
+* `src/index.js`: Titik masuk (entry point) dari aplikasi React.
+* `src/App.css`: File untuk *styling* komponen App.
 
-### `npm run build`
+## Testing & Catatan
+Secara bawaan, file `src/App.test.js` mencari teks "learn react". Karena kode di `App.js` sudah diubah menjadi "Hello world!", *test* bawaan akan gagal. 
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Untuk memperbaikinya, ubah baris ke-6 pada `src/App.test.js` menjadi:
+```javascript
+const linkElement = screen.getByText(/hello world/i);
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Setelah disesuaikan, kamu bisa menjalankan *test runner* dengan perintah:
+```bash
+npm test
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+*Dibuat untuk keperluan belajar dan eksplorasi React.*
